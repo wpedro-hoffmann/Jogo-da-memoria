@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Memória</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/png" href="img/titulo.png">
+  
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body class="dark">
+  <h1>🃏 Jogo da Memória</h1>
+
+  <div class="hud">
+    <p id="score">Pontuação: 0</p>
+    <p id="level">Fase: 1</p>
+    <p id="timer">⏳ Tempo: 60s</p>
+  </div>
+
+  <div id="game-board" class="game-board"></div>
+
+  <div class="controls">
+    <button id="restart">🔄 Reiniciar</button>
+    <button id="theme-toggle">🌗 Tema</button>
+    <button id="mute-toggle">🔊 Música</button>
+    <button id="exit-btn">❌ Sair</button>
+  </div>
+
+  <div id="message" class="message"></div>
+
+  <audio id="bg-music" loop autoplay>
+    <source src="https://www.bensound.com/bensound-music/bensound-creativeminds.mp3" type="audio/mp3">
+  </audio>
+
+  <audio id="flip-sound" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+  <audio id="match-sound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+  <audio id="fail-sound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+  <audio id="win-level-sound" src="sons/win.mp3"></audio>
+  <audio id="gameover-sound" src="sons/gameover.mp3"></audio>
+
+
+  <script src="js/app.js"></script>
+</body>
+</html>

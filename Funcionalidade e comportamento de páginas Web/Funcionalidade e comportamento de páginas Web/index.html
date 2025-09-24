@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Memória</title>
+  <link rel="icon" type="image/png" href="img/titulo.png">
+  <link rel="stylesheet" href="css/login.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body class="dark">
+  <div class="container">
+    <img src="../img/titulo.png" alt="Jogo da Memória" class="logo">
+
+    <div class="controls">
+      <button id="theme-toggle">🌗 Tema</button>
+      <button id="mute-toggle">🔊 Música</button>
+    </div>
+
+    <button id="start-btn">▶️ Start</button>
+  </div>
+
+  <audio id="bg-music" loop autoplay>
+    <source src="https://www.bensound.com/bensound-music/bensound-creativeminds.mp3" type="audio/mp3">
+  </audio>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
